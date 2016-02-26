@@ -30,7 +30,9 @@ Compare the log-likelihood, AIC, or BIC of the two models:
 `BIC(PPE_pheno_uncorr)`<br>
 `BIC(PPE_pheno_corr)`
 
-The uncorrelated model appears to explain the data better without overfitting.
+The uncorrelated model appears to explain the data better without overfitting, so we proceed with `PPE_pheno_uncorr`.
+
+### 
 
 ### Ancestral state reconstruction and missing data imputation
 Using the uncorrelated model, examine the results of ancestral state reconstruction (number correspond to node numbers on the phylogenetic tree in "postorder")
