@@ -16,7 +16,7 @@ Now, fit the same model, except this time assume that within-species observation
 
 `PPE_pheno_corr <- phylopars(trait_data = sim_data$trait_data,tree = sim_data$tree,model = "BM",pheno_correlated = TRUE)`
 
-**NOTE:** If your data consists of species means rather than intraspecific observations, or if you wish to run analyses _without_ incorporating intraspecific variation, set `pheno_error=FALSE` and `pheno_correlated=FALSE`.
+**NOTE:** If your data consists of species means rather than intraspecific observations, or if you wish to run analyses _without_ incorporating intraspecific variation, set `pheno_error=FALSE` and `pheno_correlated=FALSE` (which is done automatically if the number of intraspecific observations is less than or equal to 1 for all species).
 
 ### Model selection
 Compare the log-likelihood, AIC, or BIC of the two models:
