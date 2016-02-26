@@ -1,0 +1,38 @@
+### Simulate data
+Start by simulating data for 2 traits on a phylogenetic tree with 10 species, and 3 intraspecific observations for each species-trait combination, but with 10 individual data points randomly missing.
+
+`set.seed(1) # Set the seed for reproducible results`<br>
+`sim_data <- simtraits(ntaxa = 10,ntraits = 2,nreps = 3,nmissing = 10)`
+
+`sim_data$trait_data`<br>
+`plot(sim_data$tree)`
+
+### Fit evolutionary models
+Fit a Brownian motion model of evolution that incorporates intraspecific (or "phenotypic") variation, and assuming within-species observations are uncorrelated.
+
+`PPE_pheno_uncorr <- phylopars(trait_data = sim_data$trait_data,tree = sim_data$tree,model = "BM",pheno_correlated = FALSE)`
+
+Now, fit the same model, except this time assume that within-species observations are correlated.
+
+`PPE_pheno_corr <- phylopars(trait_data = sim_data$trait_data,tree = sim_data$tree,model = "BM",pheno_correlated = TRUE)`
+
+### Model selection
+Compare the log-likelihood, AIC, or BIC of the two models:
+
+`logLik(PPE_pheno_uncorr)`<br>
+`logLik(PPE_pheno_corr)`
+
+`AIC(PPE_pheno_uncorr)`<br>
+`AIC(PPE_pheno_corr)`
+
+`BIC(PPE_pheno_uncorr)`<br>
+`BIC(PPE_pheno_corr)`
+
+The uncorrelated model appears to explain the data better without overfitting.
+
+### Ancestral state reconstruction and missing data imputation
+Using the uncorrelated model, examine the results of ancestral state reconstruction (number correspond to node numbers on the phylogenetic tree in "postorder")
+
+`PPE_pheno_uncorr$anc_recon`<br>
+`plot(PPE_pheno_uncorr$tree)`<br>
+`nodelabels()`
