@@ -1,11 +1,18 @@
-Rphylopars is [available on CRAN](https://cran.r-project.org/web/packages/Rphylopars/index.html) and is also under continuous development. To get the most recent version of Rphylopars, download from the Rphylopars GitHub:
+Rphylopars is [available on CRAN](https://cran.r-project.org/web/packages/Rphylopars/index.html) and is also under continuous development. To get the most recent version of Rphylopars, download from the Rphylopars GitHub.
+First, install the `devtools` package if don't have it already:
 
-`# install.packages("devtools") # (if you don't already have devtools installed)`<br>
-`require(devtools)`<br>
-`install_github("ericgoolsby/Rphylopars",dependencies = TRUE)`
+`install.packages("devtools")`
 
-`# Un-comment and run the following if the above code doesn't work`<br>
-`# library(RCurl)`<br>
-`# library(httr)`<br>
-`# set_config( config( ssl_verifypeer = 0L ) )`<br>
-`# install_github("ericgoolsby/Rphylopars",dependencies = TRUE)`
+then install Rphylopars from GitHub:
+```
+require(devtools)
+install_github("ericgoolsby/Rphylopars",dependencies = TRUE)
+```
+
+if the above code doesn't work, run the following:
+```
+library(RCurl)
+library(httr)
+set_config( config( ssl_verifypeer = 0L ) )
+install_github("ericgoolsby/Rphylopars",dependencies = TRUE)
+```
