@@ -1,11 +1,16 @@
 ### Simulate data
 Start by simulating data for 2 traits on a phylogenetic tree with 10 species, and 3 intraspecific observations for each species-trait combination, but with 10 individual data points randomly missing.
+First, set the seed for reproducible results:
 
-`set.seed(1) # Set the seed for reproducible results`<br>
-`sim_data <- simtraits(ntaxa = 10,ntraits = 2,nreps = 3,nmissing = 10)`
+`set.seed(1)`
 
-`sim_data$trait_data`<br>
-`plot(sim_data$tree)`
+The following simulates a tree with 10 species (according to a pure-birth process),
+2 traits and 2 individuals per species. 10 values are then masked as missing.
+```
+sim_data <- simtraits(ntaxa=10, ntraits=2, nreps=3, nmissing=10)
+sim_data$trait_data
+plot(sim_data$tree)
+```
 
 ### Fit evolutionary models
 Fit a Brownian motion model of evolution that incorporates intraspecific (or "phenotypic") variation, and assuming within-species observations are uncorrelated.
