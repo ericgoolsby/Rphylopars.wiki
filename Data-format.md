@@ -11,3 +11,4 @@ Each row corresponds to an individual if pheno_correlated=TRUE. Otherwise, trait
 Alternatively, simulate data (and tree) with the simtraits function:<br>
 `sim_data <- simtraits(ntaxa = 15,ntraits = 4,nreps = 3,nmissing = 15)`
 
+### Proceed to [Example 1: Getting Started](https://github.com/ericgoolsby/Rphylopars/wiki/Example-1:-Getting-Started)
