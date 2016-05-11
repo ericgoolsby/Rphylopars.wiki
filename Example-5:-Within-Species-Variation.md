@@ -23,6 +23,8 @@ BIC(p_BM_uncorrelated_pheno)
 
 p_BM_uncorrelated_pheno # best supported model by BIC
 ```
+The % variance explained by the phylogeny was obtained as 100 - the ratio of the phenotypic variance to the raw variance, where the raw variance is calculated among all the observations in the usual way (without reference to the phylogeny).
+
 Next, we simulate a dataset under the same conditions as above, but with correlated within-species (phenotypic) observations.
 That is, the simulated within-species (phenotypic) covariance matrix is a full (non-diagonal) matrix.
 ```{r}
