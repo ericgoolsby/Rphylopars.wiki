@@ -1,5 +1,7 @@
 Like the models described in Felsenstein (2008) and Bruggeman et al. (2009), `Rphylopars` can directly incorporate raw individual-level data (multiple within-species observations). To demonstrate this feature, we simulate a 10-species dataset with 3 traits and multiple observations per species, with 50 data points missing completely at random. In this example, each species has 3 intraspecific observations, but note that there is no requirement for the number of within-species observations to be identical across species (i.e., any species may have 0, 1, or more observations).
 ```{r}
+library(Rphylopars)
+library(phytools) # for simulating pure-birth phylogenies
 set.seed(1) # Set the seed for reproducible results
 trait_cov <- matrix(c(4,2,2.2,2,3,1.5,2.2,1.5,2.5),nrow = 3,ncol = 3)
 trait_cov # Phylogenetic trait covariance
