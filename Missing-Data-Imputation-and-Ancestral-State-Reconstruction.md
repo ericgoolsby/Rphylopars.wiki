@@ -1,4 +1,4 @@
-# Missing data imputation, ancestral state reconstruction, and 95% confidence intervals
+### Missing data imputation, ancestral state reconstruction, and 95% confidence intervals
 The `phylopars` function automatically reconstructs the ancestral states, imputes missing data, and computes species means according to the evolutionary model (Bruggeman et al. 2009). Reconstruction and imputation variances are also provided, the square root of which can be used to compute 95% confidence intervals for the estimates, as is illustrated below for the above dataset.
 
 First we simulate a phylogeny and some data with missing observations (from the example in [Example Code: Getting Started](https://github.com/ericgoolsby/Rphylopars/wiki/Example-code:-Getting-started)), and then fit a model of evolution using the `phylopars` function.
