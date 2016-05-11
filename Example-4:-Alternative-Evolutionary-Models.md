@@ -84,3 +84,4 @@ entries are equal).
 To simulate evolution under a multivariate Ornstein-Uhlenbeck model, refer to the `mvSIM` function in the `mvMORPH` package.
 
 ### Proceed to [Example 5: Within-Species Variation](https://github.com/ericgoolsby/Rphylopars/wiki/Example-5:-Within-Species-Variation)
+### [References](https://github.com/ericgoolsby/Rphylopars/wiki/References)
