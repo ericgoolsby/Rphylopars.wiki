@@ -21,4 +21,4 @@ trait_cov # Simulated trait covariance
 ```
 We can see that the trait covariance estimated by `phylopars` is reasonably close to our simulation parameters (`trait_cov`).
 
-Next, we proceed to [Example 2: Missing Data Imputation and Ancestral State Reconstruction](https://github.com/ericgoolsby/Rphylopars/wiki/Example-2:-Missing-Data-Imputation-and-Ancestral-State-Reconstruction).
+### Proceed to [Example 2: Missing Data Imputation and Ancestral State Reconstruction](https://github.com/ericgoolsby/Rphylopars/wiki/Example-2:-Missing-Data-Imputation-and-Ancestral-State-Reconstruction).
