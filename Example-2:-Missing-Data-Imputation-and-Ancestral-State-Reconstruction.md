@@ -10,7 +10,7 @@ tree <- pbtree(n = 20)
 p_BM <- phylopars(trait_data = sim_data$trait_data,tree = sim_data$tree)
 ```
 
-Next, we view at our original data (with missing values)
+Next, we view our original data (with missing values)
 ```{r,R.options=list(max.print=20)}
 sim_data$trait_data[,2:4] # Original data with missing values
 ```
