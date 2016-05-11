@@ -46,4 +46,4 @@ p_BM_correlated_pheno  # best supported model by BIC
 
 Models with within-species variation can also incorporate alternative evolutionary models by setting `model` to the desired evolutionary model (e.g., `"OU"`, `"EB"`, `"mvOU"`).
 
-# [References](https://github.com/ericgoolsby/Rphylopars/wiki/References)
+### [References](https://github.com/ericgoolsby/Rphylopars/wiki/References)
