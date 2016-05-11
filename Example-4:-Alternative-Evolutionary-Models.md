@@ -1,4 +1,4 @@
-# Alternative evolutionary models: Ornstein-Uhlenbeck, Early-Burst
+### Alternative evolutionary models: Ornstein-Uhlenbeck, Early-Burst
 Again using our simulated phylogeny and dataset with missing observations from the example in [Example 1: Getting Started](https://github.com/ericgoolsby/Rphylopars/wiki/Example-1:-Getting-Started)), first we fit a model of evolution using the `phylopars` function.
 ```{r,R.options=list(max.print=20)}
 set.seed(21) # Set the seed for reproducible results
@@ -50,7 +50,7 @@ BIC(p_EB)
 ```
 Here, the OU model has a lower score, so OU is selected as the best-supported evolutionary model.
 
-# Multivariate Ornstein-Uhlenbeck
+### Multivariate Ornstein-Uhlenbeck
 We may also fit the multivariate Ornstein-Uhlenbeck model (`model="mvOU"`), which fits an alpha matrix (i.e., the adaptation rate parameter) to the data.
 (In the previous section, this matrix was constrained to be proportional to the identity matrix.)
 The alpha matrix can be a full matrix, in which case it influences both phylogenetic
@@ -82,3 +82,5 @@ Consistent with simulated conditions, the jointly fit OU model `p_OU` is best-su
 entries are equal).
 
 To simulate evolution under a multivariate Ornstein-Uhlenbeck model, refer to the `mvSIM` function in the `mvMORPH` package.
+
+### Proceed to [Example 5: Within-Species Variation](https://github.com/ericgoolsby/Rphylopars/wiki/Example-5:-Within-Species-Variation)
