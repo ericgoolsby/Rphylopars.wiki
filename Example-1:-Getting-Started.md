@@ -1,6 +1,8 @@
 ### Multivariate Brownian motion with missing data (no within-species variation)
 First we demonstrate fitting a simple Brownian motion model on a dataset with 20 species and 3 traits, simulated with the `simtraits` function. We simulate trait evolution with covariance stored in the variable `trait_cov` and phylogenetic tree stored in the variable `tree`. We also simulate randomly missing data by removing 10 values at random by setting `nmissing = 10`.
 ```{r}
+library(Rphylopars)
+library(phytools) # for simulating pure-birth phylogenies
 set.seed(21) # Set the seed for reproducible results
 trait_cov <- matrix(c(4,2,2.2,2,3,1.5,2.2,1.5,2.5),nrow = 3,ncol = 3)
 trait_cov # Phylogenetic trait covariance
