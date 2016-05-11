@@ -33,3 +33,4 @@ p_BM$anc_recon[21:39,] + sqrt(p_BM$anc_var[21:39,])*1.96 # Upper 95% CI
 
 ```
 ### Proceed to [Example 3: Phylogenetic Signal](https://github.com/ericgoolsby/Rphylopars/wiki/Example-3:-Phylogenetic-Signal)
+### [References](https://github.com/ericgoolsby/Rphylopars/wiki/References)
