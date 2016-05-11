@@ -1,6 +1,8 @@
 ### Alternative evolutionary models: Ornstein-Uhlenbeck, Early-Burst
 Again using our simulated phylogeny and dataset with missing observations from the example in [Example 1: Getting Started](https://github.com/ericgoolsby/Rphylopars/wiki/Example-1:-Getting-Started)), first we fit a model of evolution using the `phylopars` function.
 ```{r,R.options=list(max.print=20)}
+library(Rphylopars)
+library(phytools) # for simulating pure-birth phylogenies
 set.seed(21) # Set the seed for reproducible results
 trait_cov <- matrix(c(4,2,2.2,2,3,1.5,2.2,1.5,2.5),nrow = 3,ncol = 3)
 tree <- pbtree(n = 20)
