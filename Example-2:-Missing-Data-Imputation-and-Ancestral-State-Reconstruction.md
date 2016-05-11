@@ -2,6 +2,8 @@ The `phylopars` function automatically reconstructs the ancestral states, impute
 
 Using our simulated phylogeny and data with missing observations from the example in [Example 1: Getting Started](https://github.com/ericgoolsby/Rphylopars/wiki/Example-1:-Getting-Started)), we fit a model of evolution using the `phylopars` function.
 ```{r,R.options=list(max.print=20)}
+library(Rphylopars)
+library(phytools) # for simulating pure-birth phylogenies
 set.seed(21) # Set the seed for reproducible results
 trait_cov <- matrix(c(4,2,2.2,2,3,1.5,2.2,1.5,2.5),nrow = 3,ncol = 3)
 tree <- pbtree(n = 20)
