@@ -9,7 +9,7 @@ set.seed(21) # Set the seed for reproducible results
 trait_cov <- matrix(c(4,2,2.2,2,3,1.5,2.2,1.5,2.5),nrow = 3,ncol = 3)
 tree <- pbtree(n = 20)
 ```
-To estimate Pagel's lambda, simply include the argument `model="BM"`:
+To estimate Pagel's lambda, simply include the argument `model="lambda"`:
 ```{r}
 p_lambda <- phylopars(trait_data = sim_data$trait_data,
             tree = sim_data$tree,model = "lambda")
