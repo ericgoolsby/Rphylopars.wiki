@@ -7,6 +7,7 @@ library(phytools) # for simulating pure-birth phylogenies
 set.seed(21) # Set the seed for reproducible results
 trait_cov <- matrix(c(4,2,2.2,2,3,1.5,2.2,1.5,2.5),nrow = 3,ncol = 3)
 tree <- pbtree(n = 20)
+sim_data <- simtraits(v = trait_cov,tree = tree,nmissing = 10)
 p_BM <- phylopars(trait_data = sim_data$trait_data,tree = sim_data$tree)
 ```
 
